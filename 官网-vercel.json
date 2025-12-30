@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "官网-index.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/官网-index.html"
+    }
+  ],
+  "name": "数智服务港官网",
+  "description": "产业带企业的一站式数智化出海助手官方网站"
+}
